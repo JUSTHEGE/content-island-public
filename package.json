@@ -1,0 +1,19 @@
+{
+  "name": "content-island-public",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "tsx --test scripts/fingerprint.test.ts scripts/material-analysis.test.ts scripts/mixcut-scene-boundaries.test.ts scripts/mixcut-shortlist.test.ts scripts/mixcut.test.ts scripts/rewrite-input.test.ts scripts/rewrite-material-access.test.ts scripts/rewrite-runner.test.ts scripts/video-timeline.test.ts scripts/writing.test.ts",
+    "test:pg": "tsx --test scripts/material-analysis-cache.integration.test.ts"
+  },
+  "dependencies": {
+    "zod": "^4.0.15",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3"
+  }
+}

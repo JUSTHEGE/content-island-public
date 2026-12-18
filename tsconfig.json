@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "target": "ES2022",
+    "moduleResolution": "bundler",
+    "module": "esnext",
+    "esModuleInterop": true
+  }
+}
